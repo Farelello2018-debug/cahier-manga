@@ -1,5 +1,15 @@
 # Guide : du prompt au livre en vente sur Amazon
 
+> **Le livre est prêt.** Les deux fichiers à envoyer sur Amazon KDP sont dans
+> `a_envoyer_sur_amazon/` : `interieur.pdf` et `couverture.pdf`. Allez directement à
+> l'étape 5. Avant de publier, remplacez « Votre nom d'auteur » dans `livre.json`, puis
+> relancez `python3 fabriquer_cahier.py`.
+>
+> Les 50 dessins et l'illustration de couverture sont dessinés par programme, avec les
+> fichiers du dossier `dessins/` : `python3 dessins/generer.py` refait les 50 dessins et
+> `python3 dessins/couverture.py` refait l'illustration. Ce sont des images créées par
+> une IA (Claude) : à l'étape 5, répondez **OUI** à la question sur le contenu généré par IA.
+
 Ce dossier fabrique automatiquement les **deux fichiers PDF** demandés par Amazon KDP
 pour un cahier de coloriage broché :
 
